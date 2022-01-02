@@ -31,3 +31,37 @@
 <td>-</td>
 </tr>
 </table>
+
+
+# 02.01.2022
+> UML Klassendiagramm
+<table>
+<tr>
+<th>Zeit geplant</th>
+<td>3h</td>
+</tr>
+<tr>
+<th>Zeit tatsächlich</th>
+<td>3h</td>
+</tr>
+<tr>
+<th>Geplante Ziele</th>
+<td>Draft für UML-Klassendiagramm beenden</td>
+</tr>
+<tr>
+<th>Erreichte Ziele</th>
+<td>Draft fertiggestellt</td>
+</tr>
+<tr>
+<th>Ausgeführte Arbeiten</th>
+<td>1UML-Klassendiagramm erstellt</td>
+</tr>
+<tr>
+<th>Probleme</th>
+<td>Unsicherheit bei Beziehungen und Vollständigkeit</td>
+</tr>
+<tr>
+<th>Hilfestellungen</th>
+<td>-</td>
+</tr>
+</table>
