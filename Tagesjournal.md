@@ -83,7 +83,7 @@
 </tr>
 <tr>
 <th>Erreichte Ziele</th>
-<td>IMplemented left adn right movement</td>
+<td>Implemented left and right movement</td>
 </tr>
 <tr>
 <th>Ausgeführte Arbeiten</th>
