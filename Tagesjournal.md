@@ -98,3 +98,36 @@
 <td>Mostly StackOverflow</td>
 </tr>
 </table>
+
+# 04.01.2022
+> Making my repo pretty and working with PGraphics
+<table>
+<tr>
+<th>Zeit geplant</th>
+<td>1.5</td>
+</tr>
+<tr>
+<th>Zeit tatsächlich</th>
+<td>2.5</td>
+</tr>
+<tr>
+<th>Geplante Ziele</th>
+<td>Finish Projectdescription, finsih movement</td>
+</tr>
+<tr>
+<th>Erreichte Ziele</th>
+<td>GitHub looks good now. Movement still doesn't work because i dont understand PGraphics quite yet.</td>
+</tr>
+<tr>
+<th>Ausgeführte Arbeiten</th>
+<td>Listened to Feedback and improving my repo accordingly</td>
+</tr>
+<tr>
+<th>Probleme</th>
+<td>PGraphics is a pain in the butt</td>
+</tr>
+<tr>
+<th>Hilfestellungen</th>
+<td>I have not found any good sources for this function</td>
+</tr>
+</table>
