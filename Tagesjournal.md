@@ -65,3 +65,36 @@
 <td>-</td>
 </tr>
 </table>
+
+# 03.01.2022
+> Movement
+<table>
+<tr>
+<th>Zeit geplant</th>
+<td>1.5h</td>
+</tr>
+<tr>
+<th>Zeit tatsächlich</th>
+<td>2h</td>
+</tr>
+<tr>
+<th>Geplante Ziele</th>
+<td>Implementing basic movement</td>
+</tr>
+<tr>
+<th>Erreichte Ziele</th>
+<td>IMplemented left adn right movement</td>
+</tr>
+<tr>
+<th>Ausgeführte Arbeiten</th>
+<td>Well i coded</td>
+</tr>
+<tr>
+<th>Probleme</th>
+<td>clear() doesnt work how i want it to. I have to find another solution.</td>
+</tr>
+<tr>
+<th>Hilfestellungen</th>
+<td>Mostly StackOverflow</td>
+</tr>
+</table>
