@@ -131,3 +131,37 @@
 <td>I have not found any good sources for this function</td>
 </tr>
 </table>
+
+
+# 10.01.2022
+> Movement and Collisiondetection
+<table>
+<tr>
+<th>Zeit geplant</th>
+<td>3</td>
+</tr>
+<tr>
+<th>Zeit tatsächlich</th>
+<td>3</td>
+</tr>
+<tr>
+<th>Geplante Ziele</th>
+<td>Finish movement and collisiondetection</td>
+</tr>
+<tr>
+<th>Erreichte Ziele</th>
+<td>Movement works. </td>
+</tr>
+<tr>
+<th>Ausgeführte Arbeiten</th>
+<td>Coding</td>
+</tr>
+<tr>
+<th>Probleme</th>
+<td>-</td>
+</tr>
+<tr>
+<th>Hilfestellungen</th>
+<td>-</td>
+</tr>
+</table>
