@@ -165,3 +165,37 @@
 <td>-</td>
 </tr>
 </table>
+
+
+# 11.01.2022
+> Collision detection und Code verschönern
+<table>
+<tr>
+<th>Zeit geplant</th>
+<td>3h</td>
+</tr>
+<tr>
+<th>Zeit tatsächlich</th>
+<td>3h+</td>
+</tr>
+<tr>
+<th>Geplante Ziele</th>
+<td>Collision mit so wenig klassen/Objekte wie möglich erstellen</td>
+</tr>
+<tr>
+<th>Erreichte Ziele</th>
+<td>Code ist besser Objektorientiert und Collision Prototyp läuft.</td>
+</tr>
+<tr>
+<th>Ausgeführte Arbeiten</th>
+<td>Coding und Tim geholfen </td>
+</tr>
+<tr>
+<th>Probleme</th>
+<td>-</td>
+</tr>
+<tr>
+<th>Hilfestellungen</th>
+<td>-</td>
+</tr>
+</table>
